@@ -9,6 +9,13 @@ Versions follow `MAJOR.MINOR.PATCH`:
 - **MINOR** for new features or settings
 - **MAJOR** for changes that break saved settings or how the app is operated
 
+## [0.11.3] - 2026-12-14
+
+### Changed
+- **New logo (V3)**: the redrawn CLEAN NOTES JOE wordmark in the console header, the About box and the Sender, and the
+  new coffee cup as the app icon (windows, taskbar, the Sender's tray and the Windows apps), matching Playback Joe.
+  `tools/make-icons.js` (from Playback Joe) makes the icons from the cup.
+
 ## [0.11.2] - 2026-11-14
 
 ### Changed

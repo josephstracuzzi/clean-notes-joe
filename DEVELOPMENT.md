@@ -16,6 +16,17 @@ npm run build:mac         # both Mac apps in dist/ (on a Mac)
 ## Test deck
 `test_decks/Clean Notes Joe Test Deck.pptx` is where the LOAD dialog starts until you've opened a deck. Its 10 slides tell a short history of Canada, and their notes cover very short notes, several short lines, no notes, one paragraph, notes long enough to scroll, a full script, soft line breaks and blank lines, a hidden slide, special characters and other scripts (French accents, Inuktitut syllabics), and all-caps notes. Each slide says on it what it tests. The notes are in `tools/make-test-deck.js`; rebuild the deck with `node tools/make-test-deck.js` (no dependencies: it reuses the deck's own theme and layouts and rewrites every title, slide text and set of notes).
 
+## Logo and icons
+The masters live in `C:\Sync\DESIGN - SOFTWARE\PLAYBACK JOE\PLAYBACK JOE LOGO DESIGN` (shared with Playback Joe).
+`logo.svg` is a copy of `CLEAN NOTES JOE LOGO - V3.svg`; the console header, the About box and the Sender use
+`logo.png`, rendered from it at 116 px tall. `icon.png` (512 px, windows and the Sender's tray) and `logo.ico` (16 to
+256 px, the Windows apps) are made from `JOE COFFEE CUP.svg`. Run from the project folder:
+```bash
+node_modules/electron/dist/electron.exe tools/render-svg.js logo.svg logo.png 610
+node_modules/electron/dist/electron.exe tools/make-icons.js "<path to>/JOE COFFEE CUP.svg" icon.png logo.ico
+```
+Both scripts come from Playback Joe and need the Bebas Neue font installed for the wordmark's live text.
+
 ## Branches and versions
 The project works the same way as [Playback Joe](https://github.com/josephstracuzzi/playback-joe).
 
